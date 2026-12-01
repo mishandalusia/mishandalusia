@@ -42,5 +42,5 @@ I am a Sarjana Komputer candidate at President University (Jababeka Scholarship 
 
 ## Education
 
-- **President University**, Sarjana Komputer (S.Kom.), Sep 2024 - Present. Jababeka Scholarship (70% tuition for 3 years).
+- **President University**, Sarjana Komputer (S.Kom.), Sep 2024 - Present. Jababeka Scholarship.
 - **SMK Smart Bekasi**, Computer and Network Engineering, Jun 2021 - Jun 2024.
